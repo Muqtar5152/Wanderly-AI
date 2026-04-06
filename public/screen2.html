@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#8e4e00",
+                    "on-tertiary-container": "#502900",
+                    "surface-dim": "#dad7f3",
+                    "primary-container": "#1ca9c9",
+                    "surface": "#fcf8ff",
+                    "error-container": "#ffdad6",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed": "#001f27",
+                    "on-background": "#1a1a2e",
+                    "surface-variant": "#e2e0fc",
+                    "primary-fixed": "#b2ebff",
+                    "on-secondary-fixed": "#001f25",
+                    "outline-variant": "#bcc8cd",
+                    "secondary-container": "#a6eefe",
+                    "surface-tint": "#00677d",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed-variant": "#004e5a",
+                    "on-surface-variant": "#3d494d",
+                    "on-tertiary-fixed-variant": "#6c3a00",
+                    "on-primary-fixed-variant": "#004e5e",
+                    "inverse-surface": "#2f2e43",
+                    "on-secondary-container": "#1d6e7c",
+                    "tertiary-container": "#da8837",
+                    "on-tertiary-fixed": "#2e1500",
+                    "on-error": "#ffffff",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#ffdcc1",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed-dim": "#8ad1e1",
+                    "surface-container-high": "#e8e5ff",
+                    "secondary": "#126875",
+                    "primary": "#00677d",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#5ed5f6",
+                    "surface-container-low": "#f5f2ff",
+                    "on-surface": "#1a1a2e",
+                    "secondary-fixed": "#a6eefe",
+                    "on-primary": "#ffffff",
+                    "surface-bright": "#fcf8ff",
+                    "inverse-on-surface": "#f2efff",
+                    "outline": "#6d797d",
+                    "surface-container-highest": "#e2e0fc",
+                    "surface-container": "#efecff",
+                    "inverse-primary": "#5ed5f6",
+                    "on-primary-container": "#003845",
+                    "tertiary-fixed-dim": "#ffb778",
+                    "background": "#fcf8ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Bar (Shared Component Logic - Suppression applied as this is a detail screen) -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-6 py-6 pointer-events-none">
+<div class="pointer-events-auto">
+<button class="w-12 h-12 flex items-center justify-center rounded-full bg-white/80 backdrop-blur-xl shadow-[0px_10px_40px_rgba(26,26,46,0.06)] active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-on-surface" data-icon="arrow_back">arrow_back</span>
+</button>
+</div>
+<div class="flex gap-3 pointer-events-auto">
+<button class="w-12 h-12 flex items-center justify-center rounded-full bg-white/80 backdrop-blur-xl shadow-[0px_10px_40px_rgba(26,26,46,0.06)] active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-on-surface" data-icon="favorite">favorite</span>
+</button>
+<button class="w-12 h-12 flex items-center justify-center rounded-full bg-white/80 backdrop-blur-xl shadow-[0px_10px_40px_rgba(26,26,46,0.06)] active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-on-surface" data-icon="share">share</span>
+</button>
+</div>
+</header>
+<main class="pb-32">
+<!-- Hero Section -->
+<section class="h-[397px] w-full relative overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Stunning aerial view of Mahe Kerala coastline where the river meets the Arabian sea with lush coconut palms and colonial architecture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3JvwQMJQqiHyjZt1XVZ9COasqTx4V_mznEvu9ZdorqnuneJHZbSOT9wvIz6P8DqabIW0fsgmX6lBavyJp2lXQ-JVqyX1LF9Qt1MbhMAZWFppEP7cdBJ3gEz9SadUo0uhJk4y-ke2XJDuBjtW91vnuL93-5_dCdPBKOuOpjpl6BqoC2bAl-NpkdeaN3FAvJU8nt8YrXbD_dlnDj7kN4xC-yI900eRPext4syjuQtZ5RAqxMTVbZ1mosHXdB0NrYvEHkF1z9BDnMPNG"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-60"></div>
+</section>
+<!-- Content Canvas -->
+<div class="relative -mt-10 bg-white rounded-t-xl px-6 pt-10">
+<!-- Title Section -->
+<div class="mb-8">
+<h1 class="font-headline font-extrabold text-4xl tracking-tight text-on-surface mb-2">Mahe Kerala</h1>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl" data-icon="flag">flag</span>
+<span class="font-label text-sm font-semibold tracking-wider text-slate-500 uppercase">India</span>
+</div>
+</div>
+<!-- Description -->
+<div class="mb-10">
+<p class="text-on-surface-variant leading-relaxed text-lg font-medium opacity-90">
+                    A peaceful coastal town with French charm and Kerala's soul. Experience the unique blend of colonial history and tropical serenity.
+                </p>
+</div>
+<!-- Gallery -->
+<div class="mb-12">
+<h2 class="font-headline font-bold text-xl mb-6 text-on-surface">Gallery</h2>
+<div class="flex gap-4 overflow-x-auto hide-scrollbar -mx-6 px-6">
+<div class="flex-shrink-0 w-32 h-32 rounded-lg overflow-hidden bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Sun-drenched colonial walkway with white pillars and tropical greenery in Mahe Kerala" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAf6h3m8RvXz5JwRw7_cTUTUV3Bh8W0WFHMxM8LGFkGAx7-sTIiy1fBX1REzJSJv9lu5EQaPRt040kTzQCo953i96gvovQ7ihOvTR6tIKHuhteodTUakCSCKE6r7xcsVVZsHf6a2vVDAfGD-OY9s-D2ZRv4PNW6HZpykjZop6Uz7R2jdUPDgBckgmmJogIszGCHAlYk0HudCxPegnoC-jEm_FgirUsoIiNK-HzQcruttSm_akKJleY-4JGkPheo7iMFImACOLN6i6V"/>
+</div>
+<div class="flex-shrink-0 w-32 h-32 rounded-lg overflow-hidden bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Golden sand beach in Mahe at sunset with gentle waves hitting the shore and silhouettes of palm trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSBBQ36Fm9L98xOqgcq8nPjhpE58TEufA8B8ztg9cLgPAeH0-UwJKFxKVSBKwN5RdkbL-OKHqdVk7r8TKjjZaWN1h_rGebkt-VeAj4GivcKL7RkDLAEWREVNiIqKUae7CluuEurJh0FSaJpAO7r8Io48E2ehNbuxQ6Xa_l-_tSAbkWrCYo9-B9ul_xOzL-UykT-gacMN7QT_7wYwT8uxBKZgC6axW4Qu2Ji9vBCL0TB02IF37MjxWt2FCSirVqcnrAjOmrekbM_16e"/>
+</div>
+<div class="flex-shrink-0 w-32 h-32 rounded-lg overflow-hidden bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Traditional Kerala backwater boat drifting quietly along a river lined with dense green foliage" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdTodIec1WrTmFlg1qpUMvRHONMnM8-XHnA_nY3l2ntaIIfRywDHfdUg9ROsz9PYFJJI0IJTZI0Rz5omjsJsIP_L0XweJ6et3pDThhdUZzTtHoaIb2b2JnWAK3NluhxbxAOS6uGydXdZ8GSPs67W-0hAScpteHq7gsQCJSQ1mONivmiiLBmQUnJ0RbWAUUyTbe0_VQcrnfOVcX6l-IECiA8O-KCPfZpom8wsxwE0ZYCFIvDHx-yUreX8qdKMRRg9XBxR6guDZ470x1"/>
+</div>
+<div class="flex-shrink-0 w-32 h-32 rounded-lg overflow-hidden bg-surface-container shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Close up of vibrant tropical flowers and lush green leaves in a French-style garden in Mahe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl1qoeFTpx4q8mbpjo7NTk8Qx91co289AWor0UmzUgW3IAPp246XYv0m-SqdJvuWV22Leelvm2Q7jBQ4kmGV44STBtmUB-BFThcjY7YmNpVlZ9-IQzfSVqlK2BPhrc_rQ1xq5RMDcao6OwMNUXARp2-bMwqGjbujO_QzLcmSApY1q2wlGgauXMpj5ln3Lp_Sq0yEbyUr3aBdHt6uwC4afUyJjR6GaNox_DWBbcJSa5DKEEI7_XXYacTtORsqJZLPD5FnYvyC4yokyg"/>
+</div>
+</div>
+</div>
+<!-- Content Sections -->
+<div class="space-y-10">
+<!-- Explore Mahe -->
+<section class="p-6 bg-surface-container-low rounded-lg">
+<h3 class="font-headline font-bold text-lg mb-3 text-on-surface">Explore Mahe</h3>
+<p class="text-on-surface-variant font-medium">Swipe through beaches, riverfronts, and colonial streets.</p>
+</section>
+<!-- Getting There -->
+<section>
+<h3 class="font-headline font-bold text-lg mb-4 px-2 text-on-surface">Getting There</h3>
+<div class="space-y-4">
+<div class="flex items-start gap-4 p-4 rounded-lg bg-white shadow-sm transition-all hover:bg-surface-container-lowest">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="flight">flight</span>
+<div>
+<h4 class="font-bold text-sm text-on-surface">Air</h4>
+<p class="text-sm text-on-surface-variant">Calicut International Airport (85km away).</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4 rounded-lg bg-white shadow-sm transition-all hover:bg-surface-container-lowest">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="train">train</span>
+<div>
+<h4 class="font-bold text-sm text-on-surface">Train</h4>
+<p class="text-sm text-on-surface-variant">Mahe Railway Station connected to major hubs.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4 rounded-lg bg-white shadow-sm transition-all hover:bg-surface-container-lowest">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="directions_car">directions_car</span>
+<div>
+<h4 class="font-bold text-sm text-on-surface">Road</h4>
+<p class="text-sm text-on-surface-variant">Well connected via NH66 from Kannur and Calicut.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Best Time to Visit -->
+<section class="pb-6">
+<h3 class="font-headline font-bold text-lg mb-4 px-2 text-on-surface">Best Time to Visit</h3>
+<ul class="space-y-3 px-2">
+<li class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<span class="text-on-surface-variant font-medium">October to March for pleasant weather.</span>
+</li>
+<li class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<span class="text-on-surface-variant font-medium">Monsoon season (June to Sept) for lush greens.</span>
+</li>
+</ul>
+</section>
+</div>
+</div>
+</main>
+<!-- Footer CTA Container -->
+<footer class="fixed bottom-0 left-0 right-0 p-6 bg-white/70 backdrop-blur-3xl shadow-[0px_-10px_40px_rgba(26,26,46,0.06)] z-50">
+<button class="w-full h-16 rounded-full bg-gradient-to-r from-primary to-primary-container text-white font-headline font-bold text-lg shadow-lg active:scale-[0.98] transition-transform duration-200">
+            Start a Trip
+        </button>
+</footer>
+</body></html>
